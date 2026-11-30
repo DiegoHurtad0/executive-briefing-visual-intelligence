@@ -1,0 +1,40 @@
+test_all_examples (test_brief.BriefTests.test_all_examples) ... ok
+test_all_modes_keep_critical (test_brief.BriefTests.test_all_modes_keep_critical) ... ok
+test_appendix_separation (test_brief.BriefTests.test_appendix_separation) ... ok
+test_baseline_reference (test_brief.BriefTests.test_baseline_reference) ... ok
+test_baseline_uninspected (test_brief.BriefTests.test_baseline_uninspected) ... ok
+test_constraint_not_critical (test_brief.BriefTests.test_constraint_not_critical) ... ok
+test_control_character (test_brief.BriefTests.test_control_character) ... ok
+test_critical_appendix (test_brief.BriefTests.test_critical_appendix) ... ok
+test_documented_inaccessible (test_brief.BriefTests.test_documented_inaccessible) ... ok
+test_duplicate_claim (test_brief.BriefTests.test_duplicate_claim) ... ok
+test_duplicate_evidence (test_brief.BriefTests.test_duplicate_evidence) ... ok
+test_duplicate_json_key (test_brief.BriefTests.test_duplicate_json_key) ... ok
+test_external_disclosure (test_brief.BriefTests.test_external_disclosure) ... ok
+test_glyph_fail (test_brief.BriefTests.test_glyph_fail) ... ok
+test_headline_absent (test_brief.BriefTests.test_headline_absent) ... ok
+test_headline_appendix (test_brief.BriefTests.test_headline_appendix) ... ok
+test_headline_qualifier_retained (test_brief.BriefTests.test_headline_qualifier_retained) ... ok
+test_html_injection (test_brief.BriefTests.test_html_injection) ... ok
+test_invalid_date (test_brief.BriefTests.test_invalid_date) ... ok
+test_md_injection (test_brief.BriefTests.test_md_injection) ... ok
+test_missing_evidence (test_brief.BriefTests.test_missing_evidence) ... ok
+test_multiple_actions (test_brief.BriefTests.test_multiple_actions) ... ok
+test_no_overwrite (test_brief.BriefTests.test_no_overwrite) ... ok
+test_null_baseline_label (test_brief.BriefTests.test_null_baseline_label) ... ok
+test_overflow_fails_without_partial_files (test_brief.BriefTests.test_overflow_fails_without_partial_files) ... ok
+test_pdf_all_examples_both_papers (test_brief.BriefTests.test_pdf_all_examples_both_papers) ... ok
+test_pdf_escaped_literal (test_brief.BriefTests.test_pdf_escaped_literal) ... ok
+test_production_scope (test_brief.BriefTests.test_production_scope) ... ok
+test_proposal_completed (test_brief.BriefTests.test_proposal_completed) ... ok
+test_schema (test_brief.BriefTests.test_schema) ... ok
+test_scope_required (test_brief.BriefTests.test_scope_required) ... ok
+test_sparse (test_brief.BriefTests.test_sparse) ... ok
+test_uninspected_observation (test_brief.BriefTests.test_uninspected_observation) ... ok
+test_unknown_evidence (test_brief.BriefTests.test_unknown_evidence) ... ok
+test_unknown_field (test_brief.BriefTests.test_unknown_field) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 0.893s
+
+OK

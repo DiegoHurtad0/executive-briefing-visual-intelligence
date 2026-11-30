@@ -1,0 +1,103 @@
+{
+  "schema_version": "0.1",
+  "project": "Validación de un modelo de demanda",
+  "period": "29 nov 2026",
+  "as_of": "2026-11-29",
+  "language": "es",
+  "mode": "experiment",
+  "audience": "data_science",
+  "disclosure": "internal",
+  "synthetic": true,
+  "baseline": null,
+  "headline": "c1",
+  "claims": [
+    {
+      "id": "c1",
+      "text": "El diseño experimental está listo; aún no hay evidencia de mejora.",
+      "role": "finding",
+      "assertion": "observed",
+      "activity": "reviewed",
+      "verification": "none",
+      "delivery": "not_applicable",
+      "evidence": [
+        "E1"
+      ],
+      "qualifiers": [],
+      "critical": false,
+      "placement": "main"
+    },
+    {
+      "id": "c2",
+      "text": "Se documentó la hipótesis de reducción del error y la estrategia de comparación temporal.",
+      "role": "change",
+      "assertion": "observed",
+      "activity": "reviewed",
+      "verification": "not_applicable",
+      "delivery": "not_applicable",
+      "evidence": [
+        "E1"
+      ],
+      "qualifiers": [],
+      "critical": false,
+      "placement": "main"
+    },
+    {
+      "id": "c3",
+      "text": "El diseño permite separar la evaluación de la fase de entrenamiento.",
+      "role": "implication",
+      "assertion": "inferred",
+      "activity": "not_applicable",
+      "verification": "not_applicable",
+      "delivery": "not_applicable",
+      "evidence": [
+        "E1"
+      ],
+      "qualifiers": [],
+      "critical": false,
+      "placement": "main"
+    },
+    {
+      "id": "c4",
+      "text": "No se ejecutó el experimento; no existen métricas observadas ni intervalos de confianza.",
+      "role": "constraint",
+      "assertion": "documented",
+      "activity": "not_applicable",
+      "verification": "not_applicable",
+      "delivery": "not_applicable",
+      "evidence": [
+        "E2"
+      ],
+      "qualifiers": [],
+      "critical": true,
+      "placement": "main"
+    },
+    {
+      "id": "c5",
+      "text": "Confirmar el conjunto temporal de evaluación y ejecutar el benchmark.",
+      "role": "action",
+      "assertion": "proposed",
+      "activity": "planned",
+      "verification": "not_applicable",
+      "delivery": "not_applicable",
+      "evidence": [],
+      "qualifiers": [],
+      "critical": false,
+      "placement": "main"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "locator": "Registro sintético de investigación, sección 1",
+      "kind": "document",
+      "access": "inspected"
+    },
+    {
+      "id": "E2",
+      "locator": "Registro sintético de investigación, sección 2",
+      "kind": "document",
+      "access": "inspected"
+    }
+  ],
+  "assumptions": []
+}

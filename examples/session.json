@@ -1,0 +1,119 @@
+{
+  "schema_version": "0.1",
+  "project": "Early advertising signal research",
+  "period": "29 Nov 2026",
+  "as_of": "2026-11-29",
+  "language": "en",
+  "mode": "session",
+  "audience": "personal",
+  "disclosure": "internal",
+  "synthetic": true,
+  "baseline": {
+    "text": "No joined sample available at session start.",
+    "evidence": [
+      "E1"
+    ]
+  },
+  "headline": "c1",
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Join logic is ready for a historical sample; data validation is still blocked.",
+      "role": "change",
+      "assertion": "observed",
+      "activity": "tested",
+      "verification": "synthetic_fixture",
+      "delivery": "not_deployed",
+      "evidence": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "qualifiers": [],
+      "critical": false,
+      "placement": "main"
+    },
+    {
+      "id": "c2",
+      "text": "SQL join implemented; all 40 of 40 fictional fixture rows reconciled.",
+      "role": "finding",
+      "assertion": "observed",
+      "activity": "tested",
+      "verification": "synthetic_fixture",
+      "delivery": "not_applicable",
+      "evidence": [
+        "E1",
+        "E2"
+      ],
+      "qualifiers": [],
+      "critical": false,
+      "placement": "main"
+    },
+    {
+      "id": "c3",
+      "text": "The join enables a test of whether faster click signals predict profitability.",
+      "role": "implication",
+      "assertion": "inferred",
+      "activity": "not_applicable",
+      "verification": "not_applicable",
+      "delivery": "not_applicable",
+      "evidence": [
+        "E1"
+      ],
+      "qualifiers": [
+        "No predictive association has been measured."
+      ],
+      "critical": true,
+      "placement": "main"
+    },
+    {
+      "id": "c4",
+      "text": "Historical query not executed: query permission missing.",
+      "role": "constraint",
+      "assertion": "observed",
+      "activity": "not_applicable",
+      "verification": "not_applicable",
+      "delivery": "not_applicable",
+      "evidence": [
+        "E3"
+      ],
+      "qualifiers": [],
+      "critical": true,
+      "placement": "main"
+    },
+    {
+      "id": "c5",
+      "text": "Confirm read-only query access, then execute a historical sample.",
+      "role": "action",
+      "assertion": "proposed",
+      "activity": "planned",
+      "verification": "not_applicable",
+      "delivery": "not_applicable",
+      "evidence": [],
+      "qualifiers": [],
+      "critical": false,
+      "placement": "main"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "locator": "Synthetic session log, section 1",
+      "kind": "document",
+      "access": "inspected"
+    },
+    {
+      "id": "E2",
+      "locator": "Synthetic session log, section 2",
+      "kind": "test_output",
+      "access": "inspected"
+    },
+    {
+      "id": "E3",
+      "locator": "Synthetic session log, section 3",
+      "kind": "conversation",
+      "access": "inspected"
+    }
+  ],
+  "assumptions": []
+}

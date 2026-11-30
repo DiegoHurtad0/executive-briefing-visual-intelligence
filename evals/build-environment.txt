@@ -1,0 +1,9 @@
+Python: 3.13.5
+Platform: Linux-6.18.57-x86_64-with-glibc2.41
+jsonschema: 4.26.0
+reportlab: 4.4.9
+PyMuPDF: 1.26.7
+Local metadata and reference path checks: PASS (custom validation, not official skills-ref)
+Three Letter PNG previews opened for visual inspection: session, research, decision.
+A4 combinations passed automated rendering checks; A4 images not visually inspected.
+No external agent execution or human effectiveness benchmark.

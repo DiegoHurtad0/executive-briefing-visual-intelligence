@@ -1,0 +1,295 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Executive brief 0.1",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "0.1"
+    },
+    "project": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 180,
+      "pattern": "\\S"
+    },
+    "period": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120,
+      "pattern": "\\S"
+    },
+    "as_of": {
+      "type": "string",
+      "format": "date"
+    },
+    "language": {
+      "enum": [
+        "en",
+        "es"
+      ]
+    },
+    "mode": {
+      "enum": [
+        "daily",
+        "session",
+        "weekly",
+        "research",
+        "engineering",
+        "experiment",
+        "decision",
+        "meeting",
+        "portfolio",
+        "risk",
+        "release",
+        "learning"
+      ]
+    },
+    "audience": {
+      "enum": [
+        "personal",
+        "ceo",
+        "engineering",
+        "data_science",
+        "project_management",
+        "external"
+      ]
+    },
+    "disclosure": {
+      "enum": [
+        "private",
+        "internal",
+        "external_approved"
+      ]
+    },
+    "synthetic": {
+      "type": "boolean"
+    },
+    "baseline": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 500,
+              "pattern": "\\S"
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,31}$"
+              },
+              "minItems": 1,
+              "maxItems": 50,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "text",
+            "evidence"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "headline": {
+      "type": "string",
+      "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,31}$"
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,31}$"
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1200,
+            "pattern": "\\S"
+          },
+          "role": {
+            "enum": [
+              "change",
+              "finding",
+              "implication",
+              "constraint",
+              "decision",
+              "alternative",
+              "action"
+            ]
+          },
+          "assertion": {
+            "enum": [
+              "observed",
+              "documented",
+              "inferred",
+              "proposed",
+              "unknown"
+            ]
+          },
+          "activity": {
+            "enum": [
+              "proposed",
+              "planned",
+              "in_progress",
+              "implemented",
+              "reviewed",
+              "tested",
+              "validated",
+              "unknown",
+              "not_applicable"
+            ]
+          },
+          "verification": {
+            "enum": [
+              "none",
+              "synthetic_fixture",
+              "historical",
+              "controlled_experiment",
+              "production",
+              "not_applicable",
+              "unknown"
+            ]
+          },
+          "delivery": {
+            "enum": [
+              "not_deployed",
+              "deployed",
+              "operationally_verified",
+              "not_applicable",
+              "unknown"
+            ]
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,31}$"
+            },
+            "minItems": 0,
+            "maxItems": 50,
+            "uniqueItems": true
+          },
+          "qualifiers": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 500,
+              "pattern": "\\S"
+            },
+            "minItems": 0,
+            "maxItems": 5
+          },
+          "critical": {
+            "type": "boolean"
+          },
+          "placement": {
+            "enum": [
+              "main",
+              "appendix"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "text",
+          "role",
+          "assertion",
+          "activity",
+          "verification",
+          "delivery",
+          "evidence",
+          "qualifiers",
+          "critical",
+          "placement"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "maxItems": 60
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z][A-Za-z0-9_-]{0,31}$"
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 400,
+            "pattern": "\\S"
+          },
+          "kind": {
+            "enum": [
+              "document",
+              "conversation",
+              "code",
+              "test_output",
+              "query_output",
+              "tracker",
+              "other"
+            ]
+          },
+          "access": {
+            "enum": [
+              "inspected",
+              "reported",
+              "inaccessible"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "locator",
+          "kind",
+          "access"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0,
+      "maxItems": 60
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 500,
+        "pattern": "\\S"
+      },
+      "minItems": 0,
+      "maxItems": 5
+    }
+  },
+  "required": [
+    "schema_version",
+    "project",
+    "period",
+    "as_of",
+    "language",
+    "mode",
+    "audience",
+    "disclosure",
+    "synthetic",
+    "baseline",
+    "headline",
+    "claims",
+    "evidence",
+    "assumptions"
+  ],
+  "additionalProperties": false
+}
